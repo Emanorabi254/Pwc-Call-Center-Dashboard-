@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/call_center_banner.png" alt="Call center agents banner" width="100%"/>
+<img src="images/call_center_banner.PNG" alt="Call center agents banner" width="100%"/>
 
 # 📞 PwC Call Center Performance Dashboard
 
