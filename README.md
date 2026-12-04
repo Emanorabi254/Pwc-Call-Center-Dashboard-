@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/call_center_banner.PNG" alt="Call center agents banner" width="100%"/>
+<img src="images/call_center_banner.png" alt="Call center agents banner" width="100%"/>
 
 # 📞 PwC Call Center Performance Dashboard
 
@@ -43,24 +43,24 @@ This dashboard answers all three, then lets you slice by **month, topic, and age
 <td width="50%" align="center">
 <b>🏠 HomePage</b><br/>
 <sub>Navigation hub with a card for every section</sub><br/><br/>
-<img src="screenshots/homepage.png" alt="HomePage"/>
+<img src="Screenshots/HomePage.png" alt="HomePage"/>
 </td>
 <td width="50%" align="center">
 <b>📈 Overview</b><br/>
 <sub>Executive summary and key metrics</sub><br/><br/>
-<img src="screenshots/overview.png" alt="Overview"/>
+<img src="Screenshots/Overview.png" alt="Overview"/>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 <b>🧑‍💼 Agents</b><br/>
 <sub>Individual performance and resolution</sub><br/><br/>
-<img src="screenshots/agents.png" alt="Agents"/>
+<img src="Screenshots/Agents.png" alt="Agents"/>
 </td>
 <td width="50%" align="center">
 <b>☎️ Calls</b><br/>
 <sub>Call logs, speed, and trends</sub><br/><br/>
-<img src="screenshots/calls.png" alt="Calls"/>
+<img src="Screenshots/Calls.png" alt="Calls"/>
 </td>
 </tr>
 </table>
